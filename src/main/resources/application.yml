@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: bitway-push
+  main:
+    allow-bean-definition-overriding: true
+
+logging:
+  level:
+    root: INFO
+
+# FCM JSON 파일은 firebase/service-account-key.json 에 위치
